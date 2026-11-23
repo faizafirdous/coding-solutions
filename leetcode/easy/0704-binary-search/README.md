@@ -43,28 +43,24 @@ Explanation: 2 does not exist in nums so return -1
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 9.9 MB (beats 54.68%)  
-**Submitted:** 2026-11-17T05:42:23.764Z  
+**Memory:** 9.8 MB (beats 87.76%)  
+**Submitted:** 2026-11-23T08:49:53.447Z  
 
 ```c
-#include <stdio.h>
-
-int search(int* nums, int numsSize, int target) {
-    int left = 0;
-    int right = numsSize - 1;
-
-    while (left <= right) {
-        int mid = left + (right - left) / 2;
-
-        if (nums[mid] == target) {
+ 
+int search(int* nums,int numsSize,int target)
+{
+    int left=0,right=numsSize-1,mid;
+    while(left<=right)
+    {
+        mid=left+(right-left)/2;
+        if(nums[mid]==target)
             return mid;
-        } else if (nums[mid] < target) {
-            left = mid + 1;
-        } else {
-            right = mid - 1;
-        }
+        else if(nums[mid]<target)
+            left=mid+1;
+        else
+            right=mid-1;
     }
-
     return -1;
 }
 ```
