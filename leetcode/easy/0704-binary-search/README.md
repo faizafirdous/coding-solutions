@@ -43,8 +43,8 @@ Explanation: 2 does not exist in nums so return -1
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 9.8 MB (beats 87.76%)  
-**Submitted:** 2026-11-23T08:49:53.447Z  
+**Memory:** 9.8 MB (beats 85.20%)  
+**Submitted:** 2026-11-30T08:41:55.084Z  
 
 ```c
  
